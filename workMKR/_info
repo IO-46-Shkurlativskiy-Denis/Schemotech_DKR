@@ -1,0 +1,45 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\Altera\modelsim_ase\win32aloem
+vALB
+Z1 !s100 ZK:YDA[:gU83@HIgX8oik1
+Z2 ILYSJNn8WDM[6mJh2LHh0P2
+Z3 Vo?_oeo9;=az5:n40CoZXQ3
+Z4 dD:\Altera\modelsim_ase\win32aloem
+Z5 w1778782628
+Z6 8D:/Altera/modelsim_ase/win32aloem/ALB.v
+Z7 FD:/Altera/modelsim_ase/win32aloem/ALB.v
+L0 1
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -reportprogress|300|-work|workMKR|D:/Altera/modelsim_ase/win32aloem/ALB.v|
+Z10 o-work workMKR -O0
+Z11 n@a@l@b
+!i10b 1
+!s85 0
+Z12 !s108 1778782717.200000
+Z13 !s107 D:/Altera/modelsim_ase/win32aloem/ALB.v|
+!s101 -O0
+vtb_ALB
+!i10b 1
+!s100 c2Y:mHUQ6ll;TPY6K5E;g0
+I25CXAFE6=X=ieW=MC?L=k2
+Z14 VLEL3]XAT=Ek78LPT:S:;N0
+R4
+w1778782718
+Z15 8D:/Altera/modelsim_ase/win32aloem/ALB_Testbench.v
+Z16 FD:/Altera/modelsim_ase/win32aloem/ALB_Testbench.v
+L0 1
+R8
+r1
+!s85 0
+31
+!s108 1778782718.772000
+!s107 D:/Altera/modelsim_ase/win32aloem/ALB_Testbench.v|
+Z17 !s90 -reportprogress|300|-work|workMKR|D:/Altera/modelsim_ase/win32aloem/ALB_Testbench.v|
+!s101 -O0
+R10
+Z18 ntb_@a@l@b

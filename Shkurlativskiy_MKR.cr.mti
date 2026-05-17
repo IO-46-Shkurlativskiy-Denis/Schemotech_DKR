@@ -1,0 +1,15 @@
+D:/Altera/modelsim_ase/win32aloem/ALB_Testbench.v {1 {vlog -work workMKR D:/Altera/modelsim_ase/win32aloem/ALB_Testbench.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module tb_ALB
+
+Top level modules:
+	tb_ALB
+
+} {} {}} D:/Altera/modelsim_ase/win32aloem/ALB.v {1 {vlog -work workMKR D:/Altera/modelsim_ase/win32aloem/ALB.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module ALB
+
+Top level modules:
+	ALB
+
+} {} {}}
